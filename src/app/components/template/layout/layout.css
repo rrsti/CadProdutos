@@ -1,0 +1,39 @@
+.layout-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f4f9ff;
+}
+
+.layout-container {
+  flex: 1;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
+}
+
+.sidebar {
+  width: 240px;
+  background: #f8fbff;
+  border-right: 1px solid #dbeafe;
+}
+
+.sidebar-title {
+  padding: 16px 16px 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f4c81;
+}
+
+.content-area {
+  padding: 24px;
+}
+
+.active-link {
+  background: #eaf3ff;
+  color: #0f6cbd;
+  border-radius: 0;
+}
+
+.mat-nav-list .mat-mdc-list-item:hover {
+  background: #eef6ff;
+  border-radius: 0;
+}

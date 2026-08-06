@@ -1,0 +1,80 @@
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.page-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+}
+
+.page-header p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #0f6cbd 0%, #2f80ed 100%);
+  color: white;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 6px 16px rgba(15, 108, 189, 0.2);
+}
+
+.summary-label {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(15, 108, 189, 0.08);
+  border: 1px solid #eaf3ff;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.full-width-table {
+  width: 100%;
+}
+
+.status-chip {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-chip.in-stock {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-chip.low-stock {
+  background: #eaf3ff;
+  color: #0f6cbd;
+}
+
+.status-chip.out-stock {
+  background: #fef2f2;
+  color: #c62828;
+}

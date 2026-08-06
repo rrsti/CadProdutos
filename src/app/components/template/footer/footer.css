@@ -1,0 +1,7 @@
+.footer-toolbar {
+  min-height: 44px;
+  font-size: 0.8rem;
+  padding: 0 16px;
+  background: linear-gradient(90deg, #0f4c81 0%, #1d6fd0 100%);
+  color: #fff;
+}
