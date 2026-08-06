@@ -11,21 +11,6 @@
 
 <app-breadcrumbs [items]="breadcrumbItems"></app-breadcrumbs>
 
-<div class="summary-grid">
-  <div class="summary-card">
-    <span class="summary-label">Total de produtos</span>
-    <strong>{{ products.length }}</strong>
-  </div>
-  <div class="summary-card">
-    <span class="summary-label">Em estoque</span>
-    <strong>{{ products.filter(p => p.quantity > 0).length }}</strong>
-  </div>
-  <div class="summary-card">
-    <span class="summary-label">Sem estoque</span>
-    <strong>{{ products.filter(p => p.quantity === 0).length }}</strong>
-  </div>
-</div>
-
 <div class="card">
   <div class="toolbar">
     <mat-form-field appearance="outline">
