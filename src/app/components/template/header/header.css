@@ -1,0 +1,33 @@
+.header {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  padding: 0 16px;
+  background-color: hsl(228, 7%, 71%);
+  color: #000;
+  width: 100%;
+}
+
+.header .brand {
+  display: flex;
+  align-items: center;
+}
+
+.header .logo {
+  max-height: 40px;
+  width: auto;
+}
+
+.header .title-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 24px;
+  font-weight: 600;
+}
+
+.header .title-group mat-icon {
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+}
