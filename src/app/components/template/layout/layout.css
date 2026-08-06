@@ -2,24 +2,25 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background: #f4f9ff;
 }
 
 .layout-container {
   flex: 1;
-  background: #f7f9fc;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
 }
 
 .sidebar {
   width: 240px;
-  background: #ffffff;
-  border-right: 1px solid #e5e7eb;
+  background: #f8fbff;
+  border-right: 1px solid #dbeafe;
 }
 
 .sidebar-title {
   padding: 16px 16px 8px;
   font-size: 1rem;
   font-weight: 700;
-  color: #374151;
+  color: #0f4c81;
 }
 
 .content-area {
@@ -27,6 +28,12 @@
 }
 
 .active-link {
-  background: #e8eaf6;
-  border-radius: 8px;
+  background: #eaf3ff;
+  color: #0f6cbd;
+  border-radius: 0;
+}
+
+.mat-nav-list .mat-mdc-list-item:hover {
+  background: #eef6ff;
+  border-radius: 0;
 }

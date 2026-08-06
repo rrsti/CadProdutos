@@ -23,14 +23,14 @@
 }
 
 .summary-card {
-  background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+  background: linear-gradient(135deg, #0f6cbd 0%, #2f80ed 100%);
   color: white;
-  border-radius: 12px;
+  border-radius: 14px;
   padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 6px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 6px 16px rgba(15, 108, 189, 0.2);
 }
 
 .summary-label {
@@ -40,9 +40,10 @@
 
 .card {
   background: white;
-  border-radius: 12px;
+  border-radius: 14px;
   padding: 16px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 14px rgba(15, 108, 189, 0.08);
+  border: 1px solid #eaf3ff;
 }
 
 .toolbar {
@@ -69,11 +70,11 @@
 }
 
 .status-chip.low-stock {
-  background: #fff3e0;
-  color: #ef6c00;
+  background: #eaf3ff;
+  color: #0f6cbd;
 }
 
 .status-chip.out-stock {
-  background: #ffebee;
+  background: #fef2f2;
   color: #c62828;
 }

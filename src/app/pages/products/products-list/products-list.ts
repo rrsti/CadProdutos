@@ -22,7 +22,7 @@ export class ProductsListComponent {
     { label: 'Produtos' },
   ];
 
-  displayedColumns = ['name', 'price', 'quantity', 'status'];
+  displayedColumns = ['name', 'price', 'quantity', 'status', 'actions'];
   searchTerm = '';
 
   products = [

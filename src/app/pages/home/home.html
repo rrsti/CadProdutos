@@ -1,0 +1,56 @@
+<section class="page-header">
+  <div>
+    <h1>Dashboard</h1>
+    <p>Resumo geral do controle de produtos e estoque.</p>
+  </div>
+</section>
+
+<app-breadcrumbs [items]="breadcrumbItems"></app-breadcrumbs>
+
+<div class="summary-grid">
+  <mat-card class="summary-card">
+    <div class="summary-icon"><mat-icon>inventory_2</mat-icon></div>
+    <div>
+      <div class="summary-label">Total de produtos</div>
+      <strong>{{ totalProducts }}</strong>
+    </div>
+  </mat-card>
+
+  <mat-card class="summary-card">
+    <div class="summary-icon"><mat-icon>warehouse</mat-icon></div>
+    <div>
+      <div class="summary-label">Total em estoque</div>
+      <strong>{{ totalInStock }}</strong>
+    </div>
+  </mat-card>
+
+  <mat-card class="summary-card">
+    <div class="summary-icon"><mat-icon>remove_shopping_cart</mat-icon></div>
+    <div>
+      <div class="summary-label">Total sem estoque</div>
+      <strong>{{ totalOutOfStock }}</strong>
+    </div>
+  </mat-card>
+</div>
+
+<div class="dashboard-grid">
+  <mat-card class="panel-card">
+    <h3>Produtos que mais saíram</h3>
+    <div class="chart-list" *ngFor="let item of topProducts">
+      <div class="chart-row">
+        <span>{{ item.name }}</span>
+        <strong>{{ item.sold }} vendas</strong>
+      </div>
+    </div>
+  </mat-card>
+
+  <mat-card class="panel-card">
+    <h3>Últimos produtos cadastrados</h3>
+    <ul class="recent-list">
+      <li *ngFor="let item of recentProducts">
+        <span>{{ item.name }}</span>
+        <small>{{ item.date }}</small>
+      </li>
+    </ul>
+  </mat-card>
+</div>
